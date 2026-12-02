@@ -6,5 +6,6 @@ int main() {
     cout << "Learning Git Branching!" << endl;
     cout << "Main branch updated!" << endl;
     cout << "Practising Git Rebase!" <<endl;
+    cout << "Learning Git Stash!" << endl;
     return 0;
 }
