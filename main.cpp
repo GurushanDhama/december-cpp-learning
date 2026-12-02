@@ -2,7 +2,7 @@
 using namespace std;
 
 int main() {
-    cout << "Hello, Open Sources!" << endl;
+    cout << "Hello from Developer B!" << endl;
     cout << "Learning Git Branching!" << endl;
     return 0;
 }
