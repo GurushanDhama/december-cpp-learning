@@ -15,3 +15,12 @@ Compile using:
 
 ```bash
 g++ main.cpp -o main
+```
+
+## What I Learned
+
+- Linux terminal navigation and file management
+- Git commits, branching, merging and rebasing
+- Resolving merge conflicts
+- Git stash, reset and revert
+- GitHub repositories and SSH authentication
